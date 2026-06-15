@@ -1,0 +1,6 @@
+{
+  "name": "Formula 1 Hub",
+  "description": "Сучасний веб-сайт, присвячений Формулі-1: новини, календар, турнірна таблиця та результати.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
